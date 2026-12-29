@@ -1,0 +1,26 @@
+{
+  "name": "cliprverse",
+  "displayName": "Cliprverse",
+  "version": "1.0.0",
+  "description": "Find moments in your own videos by what was said, make editable clips and export them, with the Cliprverse app on your Mac.",
+  "author": {
+    "name": "Lucro Limited",
+    "email": "support@cliprverse.com",
+    "url": "https://cliprverse.com"
+  },
+  "homepage": "https://cliprverse.com",
+  "license": "SEE LICENSE IN LICENSE",
+  "keywords": [
+    "video",
+    "clips",
+    "video-editing",
+    "captions",
+    "transcript",
+    "podcast"
+  ],
+  "network": {
+    "hosts": [
+      "127.0.0.1"
+    ]
+  }
+}
